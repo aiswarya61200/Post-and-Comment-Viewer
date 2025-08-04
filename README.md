@@ -19,7 +19,7 @@ A responsive React application that fetches posts and comments from an API, allo
 
 ```
 # Clone the repo
-git clone <your-repo-url>
+git clone 
 cd react-posts-comments
 
 # Install dependencies
